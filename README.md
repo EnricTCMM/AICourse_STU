@@ -1,0 +1,2 @@
+# AI COURSE SUDENTS VERSION
+for 2027 term. 6.7 LTS (6000.7.1.f1 rel. 17/12/2026) 
